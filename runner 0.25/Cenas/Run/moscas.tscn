@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cxktw2eqlnosf"]
+
+[ext_resource type="Script" uid="uid://c6irqxqvsrxwe" path="res://Codigos/moscas.gd" id="1_8dn0d"]
+
+[node name="Moscas" type="Node2D" unique_id=1544784531]
+script = ExtResource("1_8dn0d")
+
+[node name="Timer" type="Timer" parent="." unique_id=1870112254]
+wait_time = 2.5
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

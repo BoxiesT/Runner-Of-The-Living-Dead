@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bwdbf5sos1e3i"]
+
+[ext_resource type="Script" uid="uid://b7ey4crw1w7nt" path="res://Codigos/mosca_moeda.gd" id="1_ajcua"]
+[ext_resource type="Texture2D" uid="uid://d0wjg7e0gjprv" path="res://Artes/Oficial Runner/Oficial Obstaculos/mosca.png" id="1_sq1sp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
+radius = 116.19
+
+[node name="MoscaMoeda" type="Node2D" unique_id=431973131]
+script = ExtResource("1_ajcua")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=681248217]
+z_index = 20
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("1_sq1sp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=180199216]
+shape = SubResource("CircleShape2D_xrivr")

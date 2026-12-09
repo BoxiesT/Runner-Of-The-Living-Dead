@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bpod0n8cqsy5u"]
+
+[ext_resource type="Script" uid="uid://dvhmtabsaicve" path="res://Codigos/aviso.gd" id="1_7eitr"]
+[ext_resource type="Texture2D" uid="uid://bm23l6lok3mf8" path="res://Artes/Oficial Runner/Oficial Obstaculos/Alert.png" id="2_7eitr"]
+
+[node name="Aviso" type="Node2D" unique_id=761051742]
+script = ExtResource("1_7eitr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=528816938]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_7eitr")
